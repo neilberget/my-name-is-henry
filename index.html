@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffdf4d">
+    <title>My name is Henry 🙂</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="stage" aria-live="polite">
+      <section class="panel" id="questionView">
+        <div class="face" aria-hidden="true">🙂</div>
+        <p class="eyebrow">Official Henry checkpoint</p>
+        <h1>Is your name actually Henry for real?</h1>
+        <div class="actions" aria-label="Choose your answer">
+          <button class="yes" id="yesButton" type="button">Yes</button>
+          <button class="no" id="noButton" type="button">No</button>
+        </div>
+      </section>
+
+      <section class="greeting hidden" id="greetingView">
+        <div class="burst" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="giant-smile" aria-hidden="true">🙂</div>
+        <p class="eyebrow">Access granted</p>
+        <h1>Hey, what's up, Henry?</h1>
+        <p class="message">The page checked the records and confirmed: maximum Henry detected.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
